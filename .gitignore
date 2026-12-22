@@ -1,0 +1,23 @@
+# Entradas privadas, fichas de revisão e resultados locais
+.local/
+.env
+.env.*
+*.sqlite*
+*.csv
+!exemplos/anuncios.csv
+!scripts/qualidade/precos.csv
+!scripts/qualidade/resultados.csv
+
+# Ambientes e caches
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Pesos e artefatos de treino
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+checkpoints/

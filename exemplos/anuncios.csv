@@ -1,0 +1,7 @@
+dia,fonte,codigo,modelo,ano_informado,tipo_ano,tipo_veiculo,carroceria,tracao,km,valor_exibido_brl,uf,criterio_uf,situacao_uso,status,dia_leitura,retrospectiva,url
+2026-12-22,portal_a,A1,VOLVO/FH 540,2021,modelo,Cavalo mecânico,,6x4,310000,425000,PR,,sem_evidencia,exploratorio,2026-12-22,0,https://example.org/A1
+2026-12-22,portal_a,A2,VOLVO/FH 460,2022,modelo,Cavalo mecânico,,6x2,,390000,RS,,sem_descricao,km_ausente,2026-12-22,0,https://example.org/A2
+2026-12-22,portal_b,B1,M.BENZ/ATEGO 1719,2020,modelo,Caminhão rígido,Baú,4x2,245000,55000,MG,,implemento,entrada_ou_parcelas,2026-12-22,0,https://example.org/B1
+2026-12-22,portal_b,B2,DAF/XF 530,2023,modelo,Cavalo mecânico,,6x4,160000,520000,SC,,restrita,sem_ficha,2026-12-22,0,https://example.org/B2
+2026-12-22,portal_teste,T1,VOLVO/FH 540,2020,modelo,Cavalo mecânico,,6x4,440000,350000,SP,,sem_descricao,exploratorio,2026-12-22,0,https://example.org/T1
+2026-12-22,portal_b,B3,VOLVO/FH 540,2020,modelo,Cavalo mecânico,,6x4,440000,352000,SP,,sem_descricao,exploratorio,2026-12-22,0,https://example.org/B3
