@@ -118,3 +118,7 @@ done
 ```
 
 Os resultados locais em `.local/qualidade/MODELO.json` contêm as decisões por ID e a média de tempo por caso após aquecimento. A transferência de camadas e o uso concorrente da GPU afetam os tempos.
+
+## Licença
+
+O código e os exemplos sintéticos deste repositório são distribuídos sob a [Apache License 2.0](LICENSE). Os modelos externos e seus leitores seguem as licenças dos respectivos autores.
